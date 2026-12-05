@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Swift Product Guide — practical role-based guidance for the Swift Product app." />
+  <title>Swift Product Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-topbar">
+    <button class="icon-button" id="menuToggle" aria-label="Open navigation">☰</button>
+    <a class="brand" href="#overview"><span class="brand-mark">S</span> Swift Product Guide</a>
+    <span class="topbar-label">GUIDE</span>
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand sidebar-brand" href="#overview"><span class="brand-mark">S</span><span>Swift Product Guide<small>OFFICIAL USER GUIDE</small></span></a>
+      <div class="sidebar-caption">DOCUMENTATION</div>
+      <nav id="navigation">
+        <a class="nav-link active" href="#overview"><span>⌂</span> Overview</a>
+        <a class="nav-link" href="#getting-started"><span>✦</span> Getting started</a>
+        <div class="nav-group-title">ACCOUNT & ACCESS</div>
+        <a class="nav-link" href="#accounts"><span>↪</span> Login & accounts</a>
+        <a class="nav-link" href="#device-approval"><span>▣</span> Device approval</a>
+        <div class="nav-group-title">ROLE GUIDES</div>
+        <a class="nav-link" href="#capturer"><span>◉</span> Capturer</a>
+        <a class="nav-link" href="#writer"><span>✎</span> Writer</a>
+        <a class="nav-link" href="#admin"><span>♙</span> Admin</a>
+        <a class="nav-link" href="#control-center"><span>▦</span> Control Center</a>
+        <a class="nav-link" href="#super-admin"><span>✦</span> Super Admin</a>
+        <div class="nav-group-title">PRODUCT OPERATIONS</div>
+        <a class="nav-link" href="#product-workflow"><span>⇄</span> Product workflow</a>
+        <a class="nav-link" href="#ai-features"><span>✧</span> AI features</a>
+        <a class="nav-link" href="#sheet-sync"><span>▤</span> Google Sheets sync</a>
+        <div class="nav-group-title">HELP</div>
+        <a class="nav-link" href="#settings"><span>⚙</span> Settings & permissions</a>
+        <a class="nav-link" href="#troubleshooting"><span>?</span> Troubleshooting</a>
+        <a class="nav-link" href="#faq"><span>☷</span> FAQ</a>
+        <a class="nav-link" href="#build-your-idea"><span>✧</span> App & website development</a>
+        <a class="nav-link" href="#work-with-us"><span>✉</span> Work with us</a>
+      </nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> User guide <span class="version">v1.1</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div class="breadcrumbs">Documentation <span>/</span> <b id="currentCrumb">Overview</b></div>
+        <div class="header-actions">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search this guide..." /><kbd>⌘ K</kbd></label>
+          <a class="header-link" href="#faq">Help</a>
+          <a class="header-cta header-cta-secondary" href="#contact-details">Contact us</a>
+          <a class="header-cta" href="#build-your-idea">Work with us</a>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="hero" id="overview">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> SWIFT PRODUCT DOCUMENTATION</div>
+            <h1>Everything you need<br>to work <em>smarter.</em></h1>
+            <p class="hero-lead">A practical guide to capturing products, preparing product information, managing prices and keeping your shop catalogue organised.</p>
+            <div class="hero-buttons"><a class="button button-primary" href="#getting-started">Explore the guide <span>→</span></a><a class="button button-secondary" href="#product-workflow">View product workflow</a></div>
+            <div class="hero-meta"><span>◷ Easy step-by-step instructions</span><span>•</span><span>Designed for every role</span></div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-glow"></div>
+            <div class="dashboard-window">
+              <div class="window-bar"><span></span><span></span><span></span><b>Swift Product</b><i>•••</i></div>
+              <div class="window-body">
+                <div class="mock-welcome"><small>WORKSPACE OVERVIEW</small><strong>Good morning!</strong><span>Here's what's happening with your products.</span></div>
+                <div class="mock-stats"><div><small>Total products</small><b>248</b><i>↗ 12 this week</i></div><div><small>Pending review</small><b>18</b><i class="orange">Needs attention</i></div></div>
+                <div class="mock-chart"><div class="chart-heading">Product activity <small>Last 7 days</small></div><div class="chart-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:78%"></i><i style="height:62%"></i><i style="height:92%"></i><i style="height:70%"></i></div></div>
+              </div>
+            </div>
+            <div class="floating-card"><span class="float-icon">✓</span><div><b>Product saved</b><small>Ready for the next step</small></div></div>
+          </div>
+        </section>
+
+        <section class="quick-links">
+          <a href="#capturer"><span class="quick-icon lavender">◉</span><b>Capturer guide</b><small>Capture and submit products</small><span class="quick-arrow">↗</span></a>
+          <a href="#writer"><span class="quick-icon blue">✎</span><b>Writer guide</b><small>Review product information</small><span class="quick-arrow">↗</span></a>
+          <a href="#admin"><span class="quick-icon peach">♙</span><b>Admin guide</b><small>Manage products and prices</small><span class="quick-arrow">↗</span></a>
+          <a href="#control-center"><span class="quick-icon mint">▦</span><b>Control Center guide</b><small>Manage users, shops and devices</small><span class="quick-arrow">↗</span></a>
+          <a href="#super-admin"><span class="quick-icon lavender">✦</span><b>Super Admin guide</b><small>Manage platform settings and data</small><span class="quick-arrow">↗</span></a>
+        </section>
+
+        <section class="section-block" id="getting-started">
+          <div class="section-heading"><div><div class="eyebrow">START HERE</div><h2>Getting started</h2><p>Learn the basic steps before using Swift Product.</p></div><span class="section-number">01</span></div>
+          <div class="two-column">
+            <div class="info-card"><div class="card-icon">1</div><h3>Get access to the app</h3><p>Download <b>Swift Product</b> from the Google Play Store. To use the app, your device must first be granted access by the authorised team.</p><ul><li>Install the app from the Play Store.</li><li>Contact the team using the email addresses in <b>Work with us</b> to request device access.</li><li>After access is provided, use the login details shared with you.</li><li>Keep your sign-in details private.</li></ul></div>
+            <div class="info-card"><div class="card-icon">2</div><h3>Understand your role</h3><p>Your assigned role determines which screens and actions are available to you.</p><ul><li><b>Capturer:</b> records product images and details.</li><li><b>Writer:</b> prepares and reviews product content.</li><li><b>Admin:</b> manages product information and pricing.</li><li><b>Control Center:</b> manages operational access, users, shops and device approvals.</li><li><b>Super Admin:</b> manages platform-wide settings, integrations and records.</li></ul></div>
+          </div>
+          <div class="note note-blue"><b>Before you begin</b><span>Some features depend on administrator settings, account permissions, internet access and whether AI generation or external sheet synchronisation has been enabled.</span></div>
+        </section>
+
+        <section class="section-block" id="accounts">
+          <div class="section-heading"><div><div class="eyebrow">ACCOUNT & ACCESS</div><h2>Login and accounts</h2><p>How users enter the app and reach their assigned workspace.</p></div><span class="section-number">02</span></div>
+          <div class="screen-layout">
+            <div class="screen-copy"><span class="tag">SCREEN GUIDE · SIGN IN</span><h3>Sign in to Swift Product</h3><p>Use the email address and password associated with your Swift Product account.</p><ol class="steps"><li><b>Open Swift Product.</b><span>Wait for the sign-in screen to load.</span></li><li><b>Enter your registered email address.</b><span>Use the account details provided by the Control Center or Super Admin.</span></li><li><b>Enter your password.</b><span>Check for typing errors and password case.</span></li><li><b>Tap Sign in.</b><span>The app checks your account and proceeds to the device-access step.</span></li><li><b>Request device access.</b><span>Your device must be reviewed and permitted by an authorised Admin through the Control Center.</span></li><li><b>Sign in after approval.</b><span>Once the device has been approved, return to the app and sign in to open the workspace assigned to your role.</span></li></ol></div>
+            <div class="mock-device"><div class="phone"><div class="phone-notch"></div><div class="phone-content"><div class="phone-logo">S</div><h4>Welcome back</h4><p>Sign in to continue to Swift Product</p><label>Email address</label><div class="fake-input">name@company.com</div><label>Password</label><div class="fake-input">•••••••••• <span>◉</span></div><div class="fake-forgot">Forgot password?</div><div class="fake-submit">Sign in</div><small class="mock-caption">ILLUSTRATIVE SCREEN — replace with app screenshot</small></div></div></div>
+          </div>
+          <div class="note note-blue"><b>Device access is required</b><span>For security, app access is provided through the Control Center account. Contact the team using the details in the <b>Work with us</b> section. The authorised team will review the request and provide device access and login details so you can experience Swift Product securely.</span></div>
+          <div class="subsection"><h3>Account registration and password changes</h3><p>New user registration is handled by the <b>Control Center</b> or <b>Super Admin</b>. Users do not need to create an account independently.</p><ul class="clean-list"><li><b>Change your own password:</b> open the Profile section inside Swift Product and use the password change option.</li><li><b>Administrator password update:</b> an authorised Control Center or Super Admin account can update a user's password when required.</li><li><b>Need help signing in?</b> Contact the administrator using the contact details provided in this guide.</li></ul></div>
+          <div class="note note-amber"><b>Security reminder</b><span>Device access is controlled by the authorised administration team as a security measure. Never share passwords or one-time verification codes, and do not include real credentials in screenshots or training documents.</span></div>
+        </section>
+
+        <section class="section-block" id="device-approval">
+          <div class="section-heading"><div><div class="eyebrow">ACCOUNT SECURITY</div><h2>Device approval</h2><p>Understand what happens when an account signs in from a device that needs authorisation.</p></div><span class="section-number">03</span></div>
+          <div class="screen-layout reverse">
+            <div class="screen-copy"><span class="tag">SCREEN GUIDE · DEVICE STATUS</span><h3>Request device access</h3><ol class="steps"><li><b>Install Swift Product from the Play Store.</b><span>Open the app and enter the account details provided by the administration team.</span></li><li><b>Submit the device-access request.</b><span>After tapping Sign in, follow the on-screen device access process.</span></li><li><b>Contact the Control Center.</b><span>Share the request details with the authorised administrator using the contact information in this guide.</span></li><li><b>Wait for Admin approval.</b><span>An authorised Admin reviews and permits the device through the Control Center.</span></li><li><b>Sign in after permission is granted.</b><span>Once approved, return to Swift Product and sign in to access your assigned workspace.</span></li></ol></div>
+            <div class="mock-panel"><div class="panel-top"><span class="panel-dot"></span> DEVICE APPROVAL <span class="panel-menu">•••</span></div><div class="approval-illustration">⌁</div><h4>Approval pending</h4><p>Your device request is waiting for administrator review.</p><div class="status-pill"><i></i> Pending review</div><div class="device-row"><span>▣</span><div><b>Registered device</b><small>Current device</small></div></div><small class="mock-caption">ILLUSTRATIVE SCREEN — replace with app screenshot</small></div>
+          </div>
+          <div class="note note-blue"><b>Why device approval is used</b><span>Device-level access is an additional security measure to help protect the app and its business data. Only authorised administrators should approve devices. Access is provided through the Control Center account.</span></div>
+        </section>
+
+        <section class="section-block role-section" id="capturer">
+          <div class="section-heading"><div><div class="eyebrow">ROLE GUIDE 01</div><h2>Capturer</h2><p>Capture product photographs, add product information, generate product views and track submitted captures.</p></div><span class="section-number">04</span></div>
+          <div class="role-banner purple-banner"><div><span class="role-label">YOUR WORKSPACE</span><h3>Capture products clearly and prepare them for the content workflow.</h3><p>Follow the screens below to sign in, capture product images, enter details and review your saved captures.</p></div><div class="role-symbol">◉</div></div>
+
+          <div class="subsection capturer-intro"><span class="tag">CAPTURER SCREEN WALKTHROUGH</span><h3>Follow the capture process</h3><p>The screenshots below are from the Swift Product Capturer app. Select any image to view it at a larger size.</p></div>
+          <div class="capturer-slider" data-slider="capturer">
+            <div class="capturer-slider-toolbar">
+              <span class="capturer-slide-count" aria-live="polite">01 <i>/</i> 10</span>
+              <div class="capturer-slider-controls">
+                <button class="capturer-slider-button" type="button" data-slide-prev aria-label="Previous Capturer screenshot">←</button>
+                <button class="capturer-slider-button" type="button" data-slide-next aria-label="Next Capturer screenshot">→</button>
+              </div>
+            </div>
+            <div class="capturer-gallery" data-slide-track>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_login.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_login.jpg" alt="Swift Product sign-in screen" loading="lazy"></a><figcaption><b>01 · Sign in</b><span>Enter the email address and password provided by your authorised administrator, then tap Sign In.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_dash1.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_dash1.jpg" alt="Capturer dashboard showing overview, quick actions and AI feature status" loading="lazy"></a><figcaption><b>02 · Capturer dashboard</b><span>Review the daily overview, start a new capture, open captured images and check the AI feature status displayed for your account.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_screen.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_screen.jpg" alt="Capture Product camera screen with product framing guide" loading="lazy"></a><figcaption><b>03 · Capture the product</b><span>Place the product clearly inside the camera frame and tap the camera button. Review the photo before continuing.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_gen_views.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_gen_views.jpg" alt="Generate Product Views screen with front, back, top, bottom, left and right options" loading="lazy"></a><figcaption><b>04 · Select product views</b><span>Choose the views required for the product: Front, Back, Top, Bottom, Left or Right. Tap Generate Selected Views to create the selected views when the feature is available.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_details.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_details.jpg" alt="Capture Details screen showing generated product image, product code and product title" loading="lazy"></a><figcaption><b>05 · Review image and product code</b><span>Check the generated product image and the product code displayed on the Capture Details screen. Enter or review the product title.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_details2.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_details2.jpg" alt="Capture Details screen showing keywords, short description, product content, brand and type" loading="lazy"></a><figcaption><b>06 · Complete product information</b><span>Review the keywords, short description, product content, brand and type fields. Make sure the information matches the product.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_aigeneratedview.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_aigeneratedview.jpg" alt="Generated Product Images section showing a front view image" loading="lazy"></a><figcaption><b>07 · Review generated images</b><span>Check the generated product views and the view label. Tap an image to view it at full size when needed.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_images.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_images.jpg" alt="Captured Images list with All, Pending and Completed filters" loading="lazy"></a><figcaption><b>08 · Track captured images</b><span>Open Captured Images to search by product code or date and filter records using All, Pending or Completed.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_profile.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_profile.jpg" alt="Settings screen showing Capturer profile and security options" loading="lazy"></a><figcaption><b>09 · Settings and profile</b><span>Review your profile information and role. Password management is available in the Security area of Settings.</span></figcaption></figure>
+            <figure class="capturer-shot"><a href="assets/capturer/cap_logout.jpg" target="_blank" rel="noopener"><img src="assets/capturer/cap_logout.jpg" alt="Logout confirmation dialog on the Capturer dashboard" loading="lazy"></a><figcaption><b>10 · Log out securely</b><span>Use the logout option when you finish. Confirm Logout to end your session, or choose Cancel to return to the dashboard.</span></figcaption></figure>
+          </div>
+            <div class="capturer-slider-progress" aria-hidden="true"><span></span></div>
+          </div>
+
+          <div class="subsection"><span class="tag">PRODUCT DETAILS · FIELDS</span><h3>Complete the product details carefully</h3><p>Depending on the product and the fields enabled for your account, the Capture Details screen may include:</p><ul class="clean-list"><li><b>Product title:</b> enter a short, clear name that identifies the product.</li><li><b>Keywords:</b> add relevant search terms that describe the product.</li><li><b>Short description:</b> provide a concise summary of the product.</li><li><b>Product content:</b> review the product description and check that it is accurate.</li><li><b>Brand and type:</b> select or enter the correct product information.</li><li><b>Quantity:</b> enter the quantity when applicable.</li><li><b>Discount percentage, shop actual price and service charge percentage:</b> complete these values when they are part of your capture workflow.</li></ul><p>After reviewing the fields, use <b>Generate with AI</b> when enabled and required. Check the generated content and images, then tap <b>Save Details</b>.</p></div>
+
+          <div class="note note-amber"><b>Before leaving the screen</b><span>Wait for the app to finish saving and check the Captured Images list for the product. If AI generation is enabled, review the generated content and views rather than assuming that generation has completed just because the product details screen is open.</span></div>
+        </section>
+
+        <section class="section-block role-section" id="writer">
+  <div class="section-heading"><div><div class="eyebrow">ROLE GUIDE 02</div><h2>Writer</h2><p>Prepare and review product content so catalogue information is clear, accurate and consistent.</p></div><span class="section-number">05</span></div>
+  <div class="role-banner blue-banner"><div><span class="role-label">YOUR WORKSPACE</span><h3>Turn product information into useful catalogue content.</h3><p>Work with the product details and images shared with you, and keep descriptions accurate and easy to understand.</p></div><div class="role-symbol">✎</div></div>
+  <div class="subsection"><span class="tag">WRITER SCREEN WALKTHROUGH</span><h3>Explore the Writer workspace</h3><p>Use the arrows or swipe to move between screens. Select any screenshot to view it at full size.</p></div>
+  <div class="capturer-slider role-slider" data-slider="writer">
+      <div class="capturer-slider-toolbar">
+        <span class="capturer-slide-count" aria-live="polite">01 <i>/</i> 05</span>
+        <div class="capturer-slider-controls">
+          <button class="capturer-slider-button" type="button" data-slide-prev aria-label="Previous screenshot">←</button>
+          <button class="capturer-slider-button" type="button" data-slide-next aria-label="Next screenshot">→</button>
+        </div>
+      </div>
+      <div class="capturer-gallery" data-slide-track>
+        <figure class="capturer-shot"><a href="assets/writer/writer_login.jpg" target="_blank" rel="noopener"><img src="assets/writer/writer_login.jpg" alt="Writer sign in screen" loading="lazy"></a><figcaption><b>01 · Writer sign in</b><span>Sign in with the Writer account provided by your organisation.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/writer/writer_dashboard.png" target="_blank" rel="noopener"><img src="assets/writer/writer_dashboard.png" alt="Writer dashboard" loading="lazy"></a><figcaption><b>02 · Writer dashboard</b><span>Open your workspace and review the product work available to your account.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/writer/writer_products.jpg" target="_blank" rel="noopener"><img src="assets/writer/writer_products.jpg" alt="Writer product workspace" loading="lazy"></a><figcaption><b>03 · Product workspace</b><span>Open a product to review its details and prepare clear, accurate product content.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/writer/writer_teamproducts.jpg" target="_blank" rel="noopener"><img src="assets/writer/writer_teamproducts.jpg" alt="Writer team products screen" loading="lazy"></a><figcaption><b>04 · Team products</b><span>Review products shared with the team and follow the status or next action shown in the app.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/writer/writer_profile.jpg" target="_blank" rel="noopener"><img src="assets/writer/writer_profile.jpg" alt="Writer profile screen" loading="lazy"></a><figcaption><b>05 · Profile</b><span>Review your account information and use the available profile and security options.</span></figcaption></figure>
+      </div>
+      <div class="capturer-slider-progress" aria-hidden="true"><span></span></div>
+    </div>
+  <div class="subsection"><span class="tag">CONTENT WORKFLOW</span><h3>Review and prepare product content</h3><ol class="steps">
+    <li><b>Open your product workspace.</b><span>Review the products available or assigned to your Writer account.</span></li>
+    <li><b>Select a product.</b><span>Check the product image and the information already provided.</span></li>
+    <li><b>Prepare the content.</b><span>Review the title, keywords, short description and product description. Make sure the wording matches the product.</span></li>
+    <li><b>Check accuracy and readability.</b><span>Correct spelling, remove repeated wording and avoid claims that are not supported by the product information.</span></li>
+    <li><b>Save your work.</b><span>Wait for the save confirmation and check the updated product information.</span></li>
+  </ol></div>
+  <div class="note note-blue"><b>Writing quality checklist</b><span>Use simple language, relevant keywords and clear descriptions. Describe only product features that are visible or verified, and follow any field limits shown in the app.</span></div>
+</section>
+
+        <section class="section-block role-section" id="admin">
+  <div class="section-heading"><div><div class="eyebrow">ROLE GUIDE 03</div><h2>Admin</h2><p>Review product records, maintain catalogue information and manage pricing within your assigned permissions.</p></div><span class="section-number">06</span></div>
+  <div class="role-banner peach-banner"><div><span class="role-label">YOUR WORKSPACE</span><h3>Keep product information accurate and ready for use.</h3><p>Use the Admin workspace to review product records, check images and maintain approved product details.</p></div><div class="role-symbol">♙</div></div>
+  <div class="subsection"><span class="tag">ADMIN SCREEN WALKTHROUGH</span><h3>Explore the Admin workspace</h3><p>Move through the screenshots using the arrows or swipe on touchscreens. Select an image to open it at full size.</p></div>
+  <div class="capturer-slider role-slider" data-slider="admin">
+      <div class="capturer-slider-toolbar">
+        <span class="capturer-slide-count" aria-live="polite">01 <i>/</i> 04</span>
+        <div class="capturer-slider-controls">
+          <button class="capturer-slider-button" type="button" data-slide-prev aria-label="Previous screenshot">←</button>
+          <button class="capturer-slider-button" type="button" data-slide-next aria-label="Next screenshot">→</button>
+        </div>
+      </div>
+      <div class="capturer-gallery" data-slide-track>
+        <figure class="capturer-shot"><a href="assets/admin/admin_login.jpg" target="_blank" rel="noopener"><img src="assets/admin/admin_login.jpg" alt="Swift Product Admin sign in screen" loading="lazy"></a><figcaption><b>01 · Sign in</b><span>Access Swift Product using the account and password provided by your authorised administrator.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/admin/admin_dash.jpg" target="_blank" rel="noopener"><img src="assets/admin/admin_dash.jpg" alt="Admin dashboard" loading="lazy"></a><figcaption><b>02 · Admin dashboard</b><span>Review the management overview and use the available shortcuts to open product administration.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/admin/admin_products.jpg" target="_blank" rel="noopener"><img src="assets/admin/admin_products.jpg" alt="Admin product management screen" loading="lazy"></a><figcaption><b>03 · Product management</b><span>Open product records to review product images and information. Use the actions available to your Admin account to maintain catalogue details and pricing.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/admin/admin_logout.jpg" target="_blank" rel="noopener"><img src="assets/admin/admin_logout.jpg" alt="Admin logout confirmation" loading="lazy"></a><figcaption><b>04 · Sign out</b><span>When your work is complete, use the logout option and confirm to end your session securely.</span></figcaption></figure>
+      </div>
+      <div class="capturer-slider-progress" aria-hidden="true"><span></span></div>
+    </div>
+  <div class="subsection"><span class="tag">PRODUCT REVIEW</span><h3>Review and maintain product records</h3><ol class="steps">
+    <li><b>Open the product list.</b><span>Find the product you need to review.</span></li>
+    <li><b>Check product images.</b><span>Review the original capture and any generated product views available for the record.</span></li>
+    <li><b>Verify product information.</b><span>Check the title, keywords, description, brand, type, colour and category details where displayed.</span></li>
+    <li><b>Maintain pricing where authorised.</b><span>Review the current values and enter only prices approved by your organisation.</span></li>
+    <li><b>Save and verify.</b><span>Wait for confirmation and reopen the product to make sure the updated information is displayed.</span></li>
+  </ol></div>
+  <div class="note note-amber"><b>Admin responsibility</b><span>Make changes only within your assigned permissions. Confirm product details and approved prices before saving.</span></div>
+</section>
+
+
+        <section class="section-block role-section" id="super-admin">
+  <div class="section-heading"><div><div class="eyebrow">ROLE GUIDE 04</div><h2>Super Admin</h2><p>Oversee app settings, product records, shops and user accounts across the Swift Product workspace.</p></div><span class="section-number">07</span></div>
+  <div class="role-banner super-banner"><div><span class="role-label">PLATFORM MANAGEMENT</span><h3>Manage the wider Swift Product workspace.</h3><p>Super Admin provides access to central settings and management areas that support the app's overall operation.</p></div><div class="role-symbol">✦</div></div>
+  <div class="subsection"><span class="tag">SUPER ADMIN SCREEN WALKTHROUGH</span><h3>Explore Super Admin</h3><p>Use the arrows or swipe to move between screens. Select any screenshot to view it at full size.</p></div>
+  <div class="capturer-slider role-slider" data-slider="super-admin">
+      <div class="capturer-slider-toolbar">
+        <span class="capturer-slide-count" aria-live="polite">01 <i>/</i> 05</span>
+        <div class="capturer-slider-controls">
+          <button class="capturer-slider-button" type="button" data-slide-prev aria-label="Previous screenshot">←</button>
+          <button class="capturer-slider-button" type="button" data-slide-next aria-label="Next screenshot">→</button>
+        </div>
+      </div>
+      <div class="capturer-gallery" data-slide-track>
+        <figure class="capturer-shot"><a href="assets/super_admin/super_dashboard.jpg" target="_blank" rel="noopener"><img src="assets/super_admin/super_dashboard.jpg" alt="Super Admin dashboard" loading="lazy"></a><figcaption><b>01 · Super Admin dashboard</b><span>Review the overall workspace and use the available sections to manage products, shops, users and app options.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/super_admin/super_products.jpg" target="_blank" rel="noopener"><img src="assets/super_admin/super_products.jpg" alt="Super Admin product overview" loading="lazy"></a><figcaption><b>02 · Product overview</b><span>View product records across the workspace and review their information and progress.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/super_admin/super_settings.jpg" target="_blank" rel="noopener"><img src="assets/super_admin/super_settings.jpg" alt="Super Admin settings screen" loading="lazy"></a><figcaption><b>03 · App and data settings</b><span>Manage the available AI assistance options and maintain the spreadsheet connections used for product and category information.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/super_admin/super_shopmanagement.jpg" target="_blank" rel="noopener"><img src="assets/super_admin/super_shopmanagement.jpg" alt="Super Admin shop management" loading="lazy"></a><figcaption><b>04 · Shop management</b><span>View and maintain shop records across the platform, including shop details and organisation information.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/super_admin/super_usermanagement.jpg" target="_blank" rel="noopener"><img src="assets/super_admin/super_usermanagement.jpg" alt="Super Admin user management" loading="lazy"></a><figcaption><b>05 · User management</b><span>View user accounts, create accounts where required and manage role and shop assignments.</span></figcaption></figure>
+      </div>
+      <div class="capturer-slider-progress" aria-hidden="true"><span></span></div>
+    </div>
+  <div class="subsection"><span class="tag">APP OPTIONS</span><h3>Manage AI assistance options</h3><p>Control which AI-assisted capabilities are available to users. The options are presented here in everyday language:</p>
+  <div class="two-column">
+    <div class="info-card"><div class="card-icon">01</div><h3>AI Content Assistance</h3><p>Allow authorised users to request help preparing product titles, keywords and descriptions.</p></div>
+    <div class="info-card"><div class="card-icon">02</div><h3>AI Image Creation</h3><p>Allow authorised users to create product presentation images from selected product views.</p></div>
+    <div class="info-card"><div class="card-icon">03</div><h3>Automatic Content Preparation</h3><p>Enable automatic preparation of product content where this option is part of the configured workflow.</p></div>
+    <div class="info-card"><div class="card-icon">04</div><h3>Availability controls</h3><p>Turn each available option on or off according to the needs and operating policy of your team.</p></div>
+  </div></div>
+  <div class="subsection"><span class="tag">DATA SOURCE CONFIGURATION</span><h3>Connect product and category information</h3><p>Use the spreadsheet connection options to link the relevant Google Sheets documents. Keep each connection assigned to its intended purpose.</p>
+  <ol class="steps">
+    <li><b>Open Data Source Configuration.</b><span>Choose the relevant product, category or subcategory data source.</span></li>
+    <li><b>Enter the correct spreadsheet link.</b><span>Use the link provided for that specific information set and make sure the authorised account can access it.</span></li>
+    <li><b>Save the connection.</b><span>Save the link in its matching section and check that it has been entered correctly.</span></li>
+    <li><b>Verify the information.</b><span>Confirm that the expected product or category information is available after the connection is configured.</span></li>
+  </ol>
+  <div class="note note-blue"><b>Keep data sources organised</b><span>Use separate, clearly identified connections for product information, categories and subcategories. Do not share private spreadsheet links in public documentation.</span></div>
+  </div>
+  <div class="subsection"><span class="tag">CATALOGUE ORGANISATION</span><h3>Maintain categories and subcategories</h3><div class="two-column">
+    <div class="info-card"><div class="card-icon">01</div><h3>Categories</h3><p>Maintain the main product groups so products can be organised consistently.</p></div>
+    <div class="info-card"><div class="card-icon">02</div><h3>Subcategories</h3><p>Maintain more specific groups under the appropriate main category for easier product organisation.</p></div>
+  </div></div>
+  <div class="subsection"><span class="tag">PLATFORM MANAGEMENT</span><h3>Manage shops, users and products</h3><ul class="clean-list">
+    <li><b>Shops:</b> view and maintain shop records across the workspace.</li>
+    <li><b>Users:</b> create and manage accounts, roles and shop assignments.</li>
+    <li><b>Products:</b> review product records and follow their progress through the workflow.</li>
+  </ul></div>
+  <div class="note note-amber"><b>Important</b><span>Super Admin changes may affect multiple users or shops. Review the selected area and information carefully before saving. The exact options available depend on the permissions and configuration of your app.</span></div>
+</section>
+        <section class="section-block role-section" id="control-center">
+  <div class="section-heading"><div><div class="eyebrow">ADMINISTRATION</div><h2>Control Center</h2><p>Manage device access, shop information and user accounts from one central workspace.</p></div><span class="section-number">08</span></div>
+  <div class="role-banner green-banner"><div><span class="role-label">ADMINISTRATION WORKSPACE</span><h3>Keep access, users and shops organised.</h3><p>Control Center provides authorised administrators with the tools to support secure access and day-to-day team administration.</p></div><div class="role-symbol">▦</div></div>
+  <div class="subsection"><span class="tag">CONTROL CENTER SCREEN WALKTHROUGH</span><h3>Explore Control Center</h3><p>Use the arrows or swipe to move between screens. Select any screenshot to view it at full size.</p></div>
+  <div class="capturer-slider role-slider" data-slider="control-center">
+      <div class="capturer-slider-toolbar">
+        <span class="capturer-slide-count" aria-live="polite">01 <i>/</i> 04</span>
+        <div class="capturer-slider-controls">
+          <button class="capturer-slider-button" type="button" data-slide-prev aria-label="Previous screenshot">←</button>
+          <button class="capturer-slider-button" type="button" data-slide-next aria-label="Next screenshot">→</button>
+        </div>
+      </div>
+      <div class="capturer-gallery" data-slide-track>
+        <figure class="capturer-shot"><a href="assets/control_center/control_dashboard.jpg" target="_blank" rel="noopener"><img src="assets/control_center/control_dashboard.jpg" alt="Control Center dashboard" loading="lazy"></a><figcaption><b>01 · Control Center dashboard</b><span>View the administration overview and open the available account, shop and device-management areas.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/control_center/control_deviceaccess.jpg" target="_blank" rel="noopener"><img src="assets/control_center/control_deviceaccess.jpg" alt="Control Center device access screen" loading="lazy"></a><figcaption><b>02 · Device access</b><span>Review device access requests and approve access for authorised users. This approval step helps protect the app and its product information.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/control_center/control_shopmanagement.jpg" target="_blank" rel="noopener"><img src="assets/control_center/control_shopmanagement.jpg" alt="Control Center shop management screen" loading="lazy"></a><figcaption><b>03 · Shop management</b><span>View existing shops and maintain shop details, including the shop name and location information shown in the form.</span></figcaption></figure>
+        <figure class="capturer-shot"><a href="assets/control_center/control_usermanagement.jpg" target="_blank" rel="noopener"><img src="assets/control_center/control_usermanagement.jpg" alt="Control Center user management screen" loading="lazy"></a><figcaption><b>04 · User management</b><span>Create and manage user accounts, assign the appropriate role and associate users with the correct shop where applicable.</span></figcaption></figure>
+      </div>
+      <div class="capturer-slider-progress" aria-hidden="true"><span></span></div>
+    </div>
+  <div class="subsection"><span class="tag">DEVICE ACCESS</span><h3>Review and approve device access</h3><ol class="steps">
+    <li><b>Open Device Access.</b><span>Review the requests submitted by users who need to sign in on a device.</span></li>
+    <li><b>Check the request details.</b><span>Confirm that the request belongs to the intended user and device.</span></li>
+    <li><b>Approve or manage the request.</b><span>Use the available review action according to your organisation's access policy.</span></li>
+    <li><b>Allow the user to continue.</b><span>After approval, the user can return to the app and sign in with their assigned account.</span></li>
+  </ol></div>
+  <div class="subsection"><span class="tag">SHOP & USER MANAGEMENT</span><h3>Maintain shops and team accounts</h3><div class="two-column">
+    <div class="info-card"><div class="card-icon">01</div><h3>Shop management</h3><p>View registered shops, create a shop when required and maintain its shop name, country and state details.</p></div>
+    <div class="info-card"><div class="card-icon">02</div><h3>User management</h3><p>Create user accounts, assign the correct role and link users to the appropriate shop according to your workflow.</p></div>
+  </div></div>
+  <div class="note note-blue"><b>Security and account access</b><span>Device access is approved through the Control Center to support safer app usage. Account registration and administrator-managed password updates are handled by authorised Control Center or Super Admin users.</span></div>
+</section>
+
+        <section class="section-block" id="product-workflow">
+          <div class="section-heading"><div><div class="eyebrow">HOW THE APP WORKS</div><h2>Product workflow</h2><p>A high-level view of how a product can move through the Swift Product process.</p></div><span class="section-number">09</span></div>
+          <div class="workflow">
+            <div class="workflow-step"><div class="workflow-icon purple">◉</div><div><small>STEP 01 · CAPTURER</small><h3>Capture</h3><p>Add product images and enter the required product details.</p></div></div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step"><div class="workflow-icon blue">✧</div><div><small>STEP 02 · AI PROCESSING</small><h3>Generate (if enabled)</h3><p>AI-assisted content or product views may be generated when the relevant settings are enabled.</p></div></div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step"><div class="workflow-icon sky">✎</div><div><small>STEP 03 · WRITER</small><h3>Review content</h3><p>Review and refine product information according to the assigned workflow.</p></div></div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step"><div class="workflow-icon peach">♙</div><div><small>STEP 04 · ADMIN</small><h3>Manage and verify</h3><p>Review product details and manage pricing where authorised.</p></div></div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-step"><div class="workflow-icon green">✓</div><div><small>STEP 05 · COMPLETION</small><h3>Confirm final status</h3><p>Verify the saved product record and the status of related processing tasks.</p></div></div>
+          </div>
+          <div class="note note-amber"><b>Workflow configuration may vary</b><span>The exact order, hand-off rules and status names must be confirmed against your production app. This diagram is a documentation draft, not a technical guarantee that every deployment uses the same sequence.</span></div>
+        </section>
+
+        <section class="section-block" id="ai-features">
+          <div class="section-heading"><div><div class="eyebrow">SMART PRODUCT TOOLS</div><h2>AI features</h2><p>Understand AI-assisted content and product image generation.</p></div><span class="section-number">10</span></div>
+          <div class="two-column">
+            <div class="feature-card"><div class="feature-icon">✧</div><h3>AI content generation</h3><p>Can help prepare product-related text such as titles, keywords, descriptions and other configured fields.</p><div class="feature-flow"><span>Product details</span><b>→</b><span>AI processing</span><b>→</b><span>Review text</span></div></div>
+            <div class="feature-card"><div class="feature-icon">▧</div><h3>AI product views</h3><p>Can create additional product imagery when image generation is enabled and the product is eligible for processing.</p><div class="feature-flow"><span>Source image</span><b>→</b><span>Generation</span><b>→</b><span>Review image</span></div></div>
+          </div>
+          <div class="subsection"><h3>AI assistance options</h3><div class="setting-list"><div><b>AI Content Assistance</b><span>Allows authorised users to request help preparing product titles and descriptions.</span></div><div><b>AI Image Creation</b><span>Allows authorised users to create product presentation images.</span></div><div><b>Automatic Content Preparation</b><span>Supports automatic preparation of product content where enabled for the workspace.</span></div></div></div>
+          <div class="note note-blue"><b>Always review generated results</b><span>AI-generated content and images should be checked for accuracy, relevance and suitability before they are treated as final product information.</span></div>
+        </section>
+
+        <section class="section-block" id="sheet-sync">
+          <div class="section-heading"><div><div class="eyebrow">DATA INTEGRATION</div><h2>Google Sheets synchronisation</h2><p>Understand the purpose of product and category data synchronisation.</p></div><span class="section-number">11</span></div>
+          <div class="screen-layout">
+            <div class="screen-copy"><span class="tag">INTEGRATION GUIDE</span><h3>Keep connected data aligned</h3><p>Where Google Sheets synchronisation is configured, the app may send selected product or catalogue data to a connected spreadsheet.</p><ol class="steps"><li><b>Check the integration setup.</b><span>Confirm that the correct spreadsheet and worksheet are configured.</span></li><li><b>Check column mapping.</b><span>Ensure the destination columns match the data expected by the integration.</span></li><li><b>Run or wait for synchronisation.</b><span>Follow the sync action and status shown by the app.</span></li><li><b>Verify the destination sheet.</b><span>Check that the expected row and values appear in the correct worksheet.</span></li></ol></div>
+            <div class="mock-sheet"><div class="sheet-toolbar"><b>▦</b> Product Catalogue <span>Share</span></div><div class="sheet-grid"><div class="sheet-cell header">Product Code</div><div class="sheet-cell header">Product Title</div><div class="sheet-cell header">Category</div><div class="sheet-cell header">Status</div><div class="sheet-cell">SP-001</div><div class="sheet-cell">Sample product</div><div class="sheet-cell">Textile</div><div class="sheet-cell green-text">Synced</div><div class="sheet-cell">SP-002</div><div class="sheet-cell">Sample product</div><div class="sheet-cell">Apparel</div><div class="sheet-cell orange-text">Pending</div><div class="sheet-cell">SP-003</div><div class="sheet-cell">Sample product</div><div class="sheet-cell">Fabric</div><div class="sheet-cell green-text">Synced</div></div><small class="mock-caption">ILLUSTRATIVE SCREEN — replace with actual sheet screenshot</small></div>
+          </div>
+          <div class="note note-amber"><b>Data verification</b><span>A sync success message should be followed by a quick check of the destination worksheet. Confirm the tab name, column headers, row values and any error logs if data is missing.</span></div>
+        </section>
+
+        <section class="section-block" id="settings">
+          <div class="section-heading"><div><div class="eyebrow">PREFERENCES & ACCESS</div><h2>Settings and permissions</h2><p>Manage personal settings and understand permission requirements.</p></div><span class="section-number">12</span></div>
+          <div class="two-column">
+            <div class="info-card"><div class="card-icon">⚙</div><h3>Profile and settings</h3><p>Use the profile or settings area available in your app to review account information and supported preferences.</p><ul><li>Check the signed-in account.</li><li>Review the assigned role.</li><li>Use the sign-out action when finished on a shared device.</li></ul></div>
+            <div class="info-card"><div class="card-icon">▣</div><h3>App permissions</h3><p>Swift Product does not require broad access to your device folders. It requests only the permissions needed for the features you use.</p><ul><li>Camera access is used when capturing product images.</li><li>When selecting an existing image, choose it through the device's photo picker or the specific access prompt shown.</li><li>The app does not need general folder-browsing access to use the normal capture workflow.</li></ul></div>
+          </div>
+        </section>
+
+        <section class="section-block" id="troubleshooting">
+          <div class="section-heading"><div><div class="eyebrow">HELP & SUPPORT</div><h2>Troubleshooting</h2><p>Common situations and practical checks to try first.</p></div><span class="section-number">13</span></div>
+          <div class="trouble-list">
+            <details open><summary>Unable to sign in <span>＋</span></summary><div>Check your email address and password, confirm that your account has been created and enabled, check your internet connection, and contact your administrator if the issue continues.</div></details>
+            <details><summary>Device approval is pending <span>＋</span></summary><div>Contact the authorised administrator and ask them to review the device request. After a decision, follow the on-screen instruction and reopen the app if required.</div></details>
+            <details><summary>Product appears saved, but is missing from the list <span>＋</span></summary><div>Refresh the product list, check the selected filters and status, reopen the product flow to verify the save state, and check the relevant application logs. Do not repeatedly submit the same product until you have checked whether a record already exists.</div></details>
+            <details><summary>AI content or images are not available <span>＋</span></summary><div>Check whether the relevant AI feature is enabled, whether the product was saved successfully, and whether the generation task completed or reported an error. Review the processing status and retry only when appropriate.</div></details>
+            <details><summary>Product title, description or price did not update <span>＋</span></summary><div>Check that the correct product was edited, all required fields were saved, and your role has permission to edit that field. Reopen the product details to verify the stored value.</div></details>
+            <details><summary>Google Sheets data is missing <span>＋</span></summary><div>Verify the spreadsheet, worksheet tab, column headers and integration configuration. Check the sync result and application logs for mapping or permission errors.</div></details>
+            <details><summary>Product image is not displaying <span>＋</span></summary><div>Check your internet connection, confirm that the image upload completed, and verify that the relevant storage location is accessible to the app. If only generated images are missing, check the generated-image processing status separately.</div></details>
+          </div>
+        </section>
+
+        <section class="section-block" id="faq">
+          <div class="section-heading"><div><div class="eyebrow">QUICK ANSWERS</div><h2>Frequently asked questions</h2><p>Short answers to common Swift Product questions.</p></div><span class="section-number">14</span></div>
+          <div class="faq-grid">
+            <div><h3>Why do I see different menus from another user?</h3><p>Menus and actions depend on your assigned role and permissions.</p></div>
+            <div><h3>Can every user edit product prices?</h3><p>No. Price editing should be available only to roles authorised by the organisation.</p></div>
+            <div><h3>Is AI generation always available?</h3><p>No. AI features depend on configuration, availability and the relevant feature settings.</p></div>
+            <div><h3>How do I know a product is saved?</h3><p>Look for the app's save confirmation and verify that the product appears in the relevant product list.</p></div>
+            <div><h3>What should I do if an issue continues?</h3><p>Record the screen, action and error message, then contact your app administrator or support team.</p></div>
+            <div><h3>Will these screenshots match my app?</h3><p>The screens in this draft are illustrative placeholders. They will be replaced with your actual app screenshots later.</p></div>
+          </div>
+        </section>
+
+
+        <section class="section-block" id="build-your-idea">
+          <div class="section-heading"><div><div class="eyebrow">IDEA TO DIGITAL PRODUCT</div><h2>Have an idea? Let's turn it into reality.</h2><p>We help transform ideas into practical digital products through mobile app development and website development, shaped around your goals and requirements.</p></div><span class="section-number">15</span></div>
+          <div class="client-hero">
+            <div class="client-copy">
+              <span class="client-kicker">MOBILE APPS · WEBSITES · CUSTOM DIGITAL SOLUTIONS</span>
+              <h3>Your idea deserves<br><em>a thoughtful build.</em></h3>
+              <p>Whether you are starting with an idea, improving an existing process or looking for a digital solution for your business, we can work with you to plan and develop a product that fits your needs.</p>
+              <div class="client-actions">
+                <a class="button button-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=ramesh.ramaswamy%40gmail.com&cc=jothimeenaa2003%40gmail.com%2Ckirranvijay%40gmail.com&su=Discussing+requirements+for+the+business" target="_blank" rel="noopener noreferrer" data-email-action="discuss-your-idea">Discuss your idea <span>→</span></a>
+                <a class="button button-secondary" href="https://mail.google.com/mail/?view=cm&fs=1&to=ramesh.ramaswamy%40gmail.com&cc=jothimeenaa2003%40gmail.com%2Ckirranvijay%40gmail.com&su=Discussing+requirements+for+the+business" target="_blank" rel="noopener noreferrer" data-email-action="talk-about-a-project">Talk about a project</a>
+              </div>
+            </div>
+            <div class="client-visual">
+              <div class="client-orbit orbit-one"></div><div class="client-orbit orbit-two"></div>
+              <div class="client-center"><span>✦</span><b>Your idea</b><small>Made into a product</small></div>
+              <div class="client-chip chip-one">Mobile apps</div>
+              <div class="client-chip chip-two">Websites</div>
+              <div class="client-chip chip-three">Custom features</div>
+            </div>
+          </div>
+          <div class="client-benefits">
+            <div><span class="benefit-icon">▣</span><h4>Mobile app development</h4><p>Build applications designed around your users, business process and required features.</p></div>
+            <div><span class="benefit-icon">⌘</span><h4>Website development</h4><p>Create professional, responsive websites that present your work and support your business goals.</p></div>
+            <div><span class="benefit-icon">⚙</span><h4>Custom digital solutions</h4><p>Plan useful features, workflows and integrations to turn your requirements into a working product.</p></div>
+          </div>
+          <div class="client-process">
+            <div class="client-process-heading"><span class="tag">OUR APPROACH</span><h3>Build with clarity at every step</h3></div>
+            <div class="client-process-steps">
+              <div><b>01</b><strong>Share your idea</strong><p>Tell us what you want to build and the problem it should solve.</p></div>
+              <div><b>02</b><strong>Understand the needs</strong><p>We discuss users, features, priorities and the expected outcome.</p></div>
+              <div><b>03</b><strong>Plan the solution</strong><p>We outline the proposed scope, approach, timeline and pricing for discussion.</p></div>
+              <div><b>04</b><strong>Develop your product</strong><p>Once the plan is agreed, we work towards building a solution around your requirements.</p></div>
+            </div>
+          </div>
+          <div class="note note-blue"><b>Practical solutions at convenient prices</b><span>We aim to deliver reliable development support with practical pricing that respects your requirements and budget. We will discuss the scope, estimated cost and timeline with you before any work begins.</span></div>
+        </section>
+
+        <section class="section-block" id="work-with-us">
+          <div class="section-heading"><div><div class="eyebrow">LET'S BUILD SOMETHING USEFUL</div><h2>Could Swift Product work for your business?</h2><p>Explore the app, discuss your workflow and see how a tailored solution could support your team.</p></div><span class="section-number">16</span></div>
+          <div class="client-hero">
+            <div class="client-copy">
+              <span class="client-kicker">APP ACCESS · PRODUCT DEMO · CUSTOM SOLUTIONS</span>
+              <h3>Have a workflow in mind?<br><em>Let's make it work.</em></h3>
+              <p>Want to see how Swift Product works, explore whether it fits your organisation, or discuss an app designed around the way your team works? Get in touch with us.</p>
+              <div class="client-actions">
+                <a class="button button-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=ramesh.ramaswamy%40gmail.com&cc=jothimeenaa2003%40gmail.com%2Ckirranvijay%40gmail.com&su=Requesting+access+for+the+Swift+Product" target="_blank" rel="noopener noreferrer" data-email-action="request-app-access">Request app access <span>→</span></a>
+                <a class="button button-secondary" href="https://mail.google.com/mail/?view=cm&fs=1&to=ramesh.ramaswamy%40gmail.com&cc=jothimeenaa2003%40gmail.com%2Ckirranvijay%40gmail.com&su=Discussing+requirements+for+the+business" target="_blank" rel="noopener noreferrer" data-email-action="discuss-your-requirements">Discuss your requirements</a>
+              </div>
+            </div>
+            <div class="client-visual">
+              <div class="client-orbit orbit-one"></div><div class="client-orbit orbit-two"></div>
+              <div class="client-center"><span>✦</span><b>Your idea</b><small>Our app solution</small></div>
+              <div class="client-chip chip-one">Your workflow</div>
+              <div class="client-chip chip-two">Your features</div>
+              <div class="client-chip chip-three">Your team</div>
+            </div>
+          </div>
+          <div class="client-benefits">
+            <div><span class="benefit-icon">◉</span><h4>Explore the app</h4><p>Request access or a walkthrough to understand the screens, workflow and features before deciding whether it suits your work.</p></div>
+            <div><span class="benefit-icon">⚙</span><h4>Customise for your needs</h4><p>Discuss role-based access, workflows, forms, dashboards, integrations and other changes that may fit your organisation's requirements.</p></div>
+            <div><span class="benefit-icon">▦</span><h4>Build more app solutions</h4><p>We can discuss other app ideas and business tools, with a focus on practical features and a solution shaped around the way your team operates.</p></div>
+          </div>
+          <div class="client-process">
+            <div class="client-process-heading"><span class="tag">HOW TO GET STARTED</span><h3>From first conversation to a tailored solution</h3></div>
+            <div class="client-process-steps">
+              <div><b>01</b><strong>Share your requirement</strong><p>Tell us about your business, team and the problem you want to solve.</p></div>
+              <div><b>02</b><strong>Explore the app</strong><p>Request access or a demonstration, subject to availability and approval.</p></div>
+              <div><b>03</b><strong>Plan the right fit</strong><p>Discuss required features, customisation, integrations and priorities.</p></div>
+              <div><b>04</b><strong>Prepare your solution</strong><p>Agree on the scope and next steps for a solution aligned with your needs.</p></div>
+            </div>
+          </div>
+          <div class="contact-panel" id="contact-details">
+            <div><span class="tag">CONTACT OUR TEAM</span><h3>Let's discuss what you need.</h3><p>For Swift Product access, a product walkthrough, app or website development, or a tailored business solution, reach out to our team.</p></div>
+            <div class="contact-links">
+              <a href="mailto:kirranvijay@gmail.com?subject=Swift%20Product%20Enquiry"><span class="contact-avatar">K</span><span><b>Kirran</b><small>kirranvijay@gmail.com</small></span><i>↗</i></a>
+              <a href="mailto:ramesh.ramaswamy@gmail.com?subject=Swift%20Product%20Enquiry"><span class="contact-avatar contact-avatar-blue">R</span><span><b>Ramesh</b><small>ramesh.ramaswamy@gmail.com</small></span><i>↗</i></a>
+              <a href="mailto:jothimeenaa2003@gmail.com?subject=Swift%20Product%20Enquiry"><span class="contact-avatar contact-avatar-green">J</span><span><b>Jothi Meenaa</b><small>jothimeenaa2003@gmail.com</small></span><i>↗</i></a>
+            </div>
+          </div>
+          <p class="client-disclaimer">App access, demonstrations, customisation, timelines and project scope are subject to discussion and confirmation. No feature, integration or delivery commitment is implied until requirements have been reviewed and agreed.</p>
+        </section>
+
+        <footer class="footer">
+          <div class="footer-brand"><span class="brand-mark">S</span><div><b>Swift Product Guide</b><small>SWIFT PRODUCT DOCUMENTATION</small></div></div>
+          <p>Clear steps. Better product workflows.</p><span class="credit-line">Designed and Developed by <b>Kirran S T</b></span>
+          <span class="footer-note">Role-based product guidance · Updated edition</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <div class="screenshot-lightbox" id="screenshotLightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+      <div class="lightbox-toolbar">
+        <div><b id="lightboxTitle">Screenshot preview</b><span id="lightboxCounter">01 / 01</span></div>
+        <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close screenshot viewer">×</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous screenshot">‹</button>
+        <img id="lightboxImage" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next screenshot">›</button>
+      </div>
+      <p id="lightboxDescription"></p>
+      <div class="lightbox-footer"><span>Swift Product Guide</span><span>Use ← → to navigate · Esc to close</span></div>
+    </div>
+  </div>
+  <div class="search-results" id="searchResults" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
