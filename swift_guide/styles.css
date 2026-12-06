@@ -723,3 +723,31 @@ a, button { touch-action:manipulation; }
   .mobile-brand-logo { width:128px; flex-basis:128px; }
   .mobile-brand-logo img { max-height:40px; }
 }
+
+
+/* PNG brand asset: mobile header, desktop sidebar, footer and browser tab */
+.mobile-brand-logo img,
+.sidebar-brand img,
+.footer-brand-logo img {
+  display:block;
+  height:auto;
+  width:100%;
+  object-fit:contain;
+  object-position:left center;
+}
+.mobile-brand-logo { width:164px; max-width:52vw; flex:0 1 164px; }
+.mobile-brand-logo img { max-height:48px; }
+.sidebar-brand { width:100%; max-width:218px; margin:0 auto 24px; }
+.sidebar-brand img { max-height:78px; }
+.footer-brand-logo { width:190px; max-width:100%; flex:0 0 auto; }
+.footer-brand-logo img { max-height:68px; }
+@media (max-width:760px) {
+  .sidebar-brand { display:none; }
+  .mobile-brand-logo { width:145px; flex-basis:145px; }
+  .mobile-brand-logo img { max-height:43px; }
+  .footer-brand-logo { width:180px; }
+}
+@media (max-width:360px) {
+  .mobile-brand-logo { width:128px; flex-basis:128px; }
+  .mobile-brand-logo img { max-height:40px; }
+}

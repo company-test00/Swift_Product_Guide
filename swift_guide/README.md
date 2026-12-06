@@ -135,3 +135,9 @@ The sidebar collapses into the mobile navigation on smaller screens. Content gri
 - Added the supplied Swift Product Guide official logo as an optimised WebP asset.
 - Replaced the placeholder lettermark in the mobile top bar, desktop sidebar and footer with the same official logo.
 - Added responsive sizing so the logo remains clear and proportionate on desktop, tablet and mobile screens.
+
+
+## Logo asset fix — v1.5
+- The brand logo is now loaded from `assets/logo/app_icon.png`.
+- The same PNG is used in the mobile header, desktop sidebar, footer and browser tab favicon.
+- Keep the PNG file at this exact relative path when deploying to Vercel. File names and letter case must match.
