@@ -141,3 +141,9 @@ The sidebar collapses into the mobile navigation on smaller screens. Content gri
 - The brand logo is now loaded from `assets/logo/app_icon.png`.
 - The same PNG is used in the mobile header, desktop sidebar, footer and browser tab favicon.
 - Keep the PNG file at this exact relative path when deploying to Vercel. File names and letter case must match.
+
+
+## Brand and favicon refinement — v1.6
+- The brand is now a compact square logo mark with the visible text “Swift Product Guide” and “OFFICIAL USER GUIDE” alongside it in the mobile header, desktop sidebar and footer.
+- Added multi-size `favicon.ico`, PNG favicon and Apple touch icon declarations with a version query to help browsers refresh cached icons.
+- Logo files are stored in `assets/logo/`: `app_icon_mark.png`, `favicon.ico`, and the original `app_icon.png`.
