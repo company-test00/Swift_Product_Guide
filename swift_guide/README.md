@@ -129,3 +129,9 @@ The guide now has dedicated responsive layout rules for:
 - Phone landscape orientation
 
 The sidebar collapses into the mobile navigation on smaller screens. Content grids, screenshot sliders, contact cards, header actions and footer adapt to available width. Horizontal page overflow is clipped, screenshots remain contained, and interactive controls retain touch-friendly sizes.
+
+
+## Official logo update — v1.4
+- Added the supplied Swift Product Guide official logo as an optimised WebP asset.
+- Replaced the placeholder lettermark in the mobile top bar, desktop sidebar and footer with the same official logo.
+- Added responsive sizing so the logo remains clear and proportionate on desktop, tablet and mobile screens.

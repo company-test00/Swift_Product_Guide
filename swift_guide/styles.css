@@ -679,3 +679,47 @@ a, button { touch-action:manipulation; }
   html { scroll-behavior:auto; }
   *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }
+
+
+/* Official Swift Product Guide logo — shared across the three brand positions */
+.mobile-brand-logo,
+.sidebar-brand,
+.footer-brand-logo {
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  line-height:0;
+}
+.mobile-brand-logo img,
+.sidebar-brand img,
+.footer-brand-logo img {
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  object-position:left center;
+}
+.sidebar-brand {
+  width:100%;
+  max-width:218px;
+  margin:0 auto 24px;
+}
+.sidebar-brand img { width:100%; max-height:78px; }
+.mobile-brand-logo { width:164px; max-width:52vw; flex:0 1 164px; }
+.mobile-brand-logo img { max-height:48px; }
+.footer-brand-logo { width:190px; max-width:100%; flex:0 0 auto; }
+.footer-brand-logo img { max-height:68px; }
+@media (max-width:1100px) and (min-width:761px) {
+  .sidebar-brand { max-width:174px; }
+}
+@media (max-width:760px) {
+  .sidebar-brand { display:none; }
+  .mobile-brand-logo { width:145px; flex-basis:145px; }
+  .mobile-brand-logo img { max-height:43px; }
+  .footer-brand-logo { width:180px; }
+}
+@media (max-width:360px) {
+  .mobile-brand-logo { width:128px; flex-basis:128px; }
+  .mobile-brand-logo img { max-height:40px; }
+}
